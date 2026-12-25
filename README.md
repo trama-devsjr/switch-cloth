@@ -1,2 +1,2 @@
 # switch-cloth
-Loja virtual de roupas streetwear
+Loja Virtual de Roupas Streetwear
