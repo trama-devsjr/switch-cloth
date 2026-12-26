@@ -13,7 +13,3 @@ const produtos = [
     ],
   },
 ];
-
-console.log(produtos[0].lojaId);
-console.log(produtos[0].categoria);
-console.log(produtos[0].variacoes[2].cor);
