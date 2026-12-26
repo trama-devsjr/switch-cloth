@@ -1,0 +1,11 @@
+# Configurações secretas
+.env
+
+# Bibliotecas baixadas
+node_modules/
+vendor/
+
+# Arquivos do sistema e do editor
+.DS_Store
+Thumbs.db
+.vscode/
